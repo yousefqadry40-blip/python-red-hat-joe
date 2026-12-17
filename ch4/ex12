@@ -1,0 +1,10 @@
+def boost_dict_values(amount, data_dict):
+    """Adds amount to every value in data_dict in place."""
+    for key in data_dict:
+        data_dict[key] += amount
+
+
+# Example usage
+scores = {"Alice": 10, "Bob": 15, "Charlie": 20}
+boost_dict_values(5, scores)
+print(scores)  # {'Alice': 15, 'Bob': 20, 'Charlie': 25}

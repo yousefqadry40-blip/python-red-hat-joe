@@ -1,0 +1,16 @@
+def get_positive_int():
+    """Prompts for a positive integer; returns the int if valid, else 0."""
+    raw = input("Enter a positive integer: ").strip()
+    if raw.isdigit():
+        value = int(raw)
+        if value > 0:
+            return value
+    return 0
+
+
+# Example usage
+num = get_positive_int()
+if num == 0:
+    print("Error: Please enter a valid positive integer greater than 0.")
+else:
+    print(f"Valid positive integer entered: {num}")

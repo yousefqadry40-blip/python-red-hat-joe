@@ -1,0 +1,16 @@
+counts = {}
+
+while True:
+    line = input("Enter a line of text (or 'end' to finish): ").strip()
+    if line.lower() == "end":
+        break
+    for word in line.split():
+        counts[word] = counts.get(word, 0) + 1
+
+print("\nSorted alphabetically:")
+for word in sorted(counts.keys()):
+    print(f"{word}: {counts[word]}")
+
+print("\nSorted by frequency (highest first):")
+for word in sorted(counts.keys(), key=counts.get, reverse=True):
+    print(f"{word}: {counts[word]}")

@@ -1,0 +1,28 @@
+from decimal import Decimal, InvalidOperation
+import sys
+
+
+def main():
+    raw_values = sys.argv[1:]
+    if not raw_values:
+        print(f"Usage: python3 {sys.argv[0]} <num1> <num2> ...")
+        sys.exit(1)
+
+    values = []
+    for item in raw_values:
+        try:
+            values.append(Decimal(item))
+        except InvalidOperation:
+            print(f"Error: '{item}' cannot be converted to a number.")
+            sys.exit(1)
+
+    total = sum(values)
+    avg = total / Decimal(len(values))
+
+    print(f"Items ({len(values)}): {[str(v) for v in values]}")
+    print(f"Total Sum: {total}")
+    print(f"Average:   {avg}")
+
+
+if __name__ == "__main__":
+    main()

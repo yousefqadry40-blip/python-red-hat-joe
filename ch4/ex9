@@ -1,0 +1,10 @@
+def outer():
+    """Returns a function that takes two integers (a, b) and returns their sum."""
+    def inner(a, b):
+        return a + b
+    return inner
+
+
+# Example usage
+add_fn = outer()
+print(add_fn(7, 8))  # 15

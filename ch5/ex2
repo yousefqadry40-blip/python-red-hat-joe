@@ -1,0 +1,10 @@
+from decimal import Decimal, ROUND_HALF_UP
+
+
+def summary(amount):
+    val = Decimal(str(amount)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return f"${val}"
+
+
+def apply_tax(amount, rate=0.14):
+    return float(Decimal(str(amount)) * (Decimal("1") + Decimal(str(rate))))

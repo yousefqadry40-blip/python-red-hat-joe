@@ -1,0 +1,8 @@
+def positive(*args, num=0):
+    """Returns how many values in *args are strictly greater than num."""
+    return sum(1 for value in args if value > num)
+
+
+# Example usage
+print(positive(5, -10, 10, -20, 30, num=0))  # 3
+print(positive(5, -10, 10, -20, 30, num=5))  # 2

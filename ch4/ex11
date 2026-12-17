@@ -1,0 +1,14 @@
+def common_elements(list1, list2):
+    """Returns a new list of elements common to both lists without duplicates."""
+    seen = set()
+    result = []
+    set2 = set(list2)
+    for item in list1:
+        if item in set2 and item not in seen:
+            seen.add(item)
+            result.append(item)
+    return result
+
+
+# Example usage
+print(common_elements([1, 2, 3, 4, 2], [3, 4, 5, 6, 3]))  # [3, 4]

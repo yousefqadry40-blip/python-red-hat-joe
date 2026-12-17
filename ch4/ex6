@@ -1,0 +1,10 @@
+def filter_positive(numbers):
+    """Returns a new list containing only numbers strictly greater than 0."""
+    return [n for n in numbers if n > 0]
+
+
+# Example usage
+original = [-5, 0, 12, -1, 8, 3]
+pos_only = filter_positive(original)
+print("Original:", original)
+print("Positive:", pos_only)

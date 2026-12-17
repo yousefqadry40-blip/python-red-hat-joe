@@ -1,0 +1,12 @@
+def max_length(items):
+    """Returns the length of the longest string in a collection."""
+    if not items:
+        return 0
+    return max(len(str(item)) for item in items)
+
+
+# Example usage
+lines = ["cat", "elephant", "dog", "hippopotamus"]
+width = max_length(lines)
+for line in lines:
+    print(line.rjust(width))

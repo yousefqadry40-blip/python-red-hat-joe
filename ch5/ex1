@@ -1,0 +1,21 @@
+def c_to_f(celsius):
+    return (celsius * 9 / 5) + 32
+
+
+def is_palindrome(text):
+    cleaned = "".join(text.lower().split())
+    return cleaned == cleaned[::-1]
+
+
+def clamp(value, low, high):
+    return max(low, min(value, high))
+
+
+def main():
+    print("25C in F:", c_to_f(25))
+    print("Is 'racecar' palindrome?:", is_palindrome("racecar"))
+    print("Clamp 15 to [0, 10]:", clamp(15, 0, 10))
+
+
+if __name__ == "__main__":
+    main()

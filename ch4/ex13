@@ -1,0 +1,23 @@
+def find_nth_occurrence(a_list, target, occurrence_num):
+    """Returns the index of the occurrence_num-th occurrence of target,
+    or raises ValueError if not found or occurrence_num < 1."""
+    if occurrence_num < 1:
+        raise ValueError("occurrence_num must be at least 1.")
+
+    count = 0
+    for idx, item in enumerate(a_list):
+        if item == target:
+            count += 1
+            if count == occurrence_num:
+                return idx
+
+    raise ValueError(
+        f"'{target}' does not occur {occurrence_num} time(s) in the list."
+    )
+
+
+# Example usage
+sample = ["a", "b", "a", "c", "a", "d"]
+print(find_nth_occurrence(sample, "a", 1))  # 0
+print(find_nth_occurrence(sample, "a", 2))  # 2
+print(find_nth_occurrence(sample, "a", 3))  # 4

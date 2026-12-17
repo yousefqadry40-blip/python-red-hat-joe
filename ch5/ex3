@@ -1,0 +1,14 @@
+import sys
+
+
+def main():
+    user_args = sys.argv[1:]
+    if not user_args:
+        print(f"Usage: python3 {sys.argv[0]} <item1> <item2> ...")
+        sys.exit(1)
+
+    print("Sorted (A-Z):", sorted(user_args, key=str.lower))
+
+
+if __name__ == "__main__":
+    main()

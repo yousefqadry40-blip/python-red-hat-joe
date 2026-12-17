@@ -1,0 +1,10 @@
+numbers = []
+
+while True:
+    raw = input("Enter a number (or 'end' to finish): ").strip()
+    if raw.lower() == "end":
+        break
+    numbers.append(int(raw))
+
+print("Numbers:", numbers)
+print("Sum:", sum(numbers))

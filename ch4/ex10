@@ -1,0 +1,8 @@
+def outer():
+    """Returns a lambda function that adds two numbers."""
+    return lambda a, b: a + b
+
+
+# Example usage
+add_fn = outer()
+print(add_fn(12, 18))  # 30
