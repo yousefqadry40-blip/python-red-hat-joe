@@ -1,0 +1,12 @@
+raw = input("Enter your lucky number: ").strip()
+
+# Handle optional leading '+' or '-' sign, then check digits
+if raw.startswith(("+", "-")):
+    digits_part = raw[1:]
+else:
+    digits_part = raw
+
+if digits_part.isdigit():
+    print(f"{raw} is a valid integer.")
+else:
+    print(f"'{raw}' is NOT a valid integer.")

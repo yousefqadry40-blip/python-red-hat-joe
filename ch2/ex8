@@ -1,0 +1,11 @@
+first = int(input("Enter the first integer: "))
+second = int(input("Enter the second integer: "))
+
+low = min(first, second)
+high = max(first, second)
+
+total = 0
+for num in range(low, high + 1):
+    total += num
+
+print(f"Sum between {first} and {second} inclusively = {total}")

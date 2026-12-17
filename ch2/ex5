@@ -1,0 +1,10 @@
+line = input("Enter numbers separated by spaces: ")
+tokens = line.split()
+
+positives = []
+for item in tokens:
+    num = int(item)
+    if num > 0:
+        positives.append(num)
+
+print("Positive numbers:", positives)
