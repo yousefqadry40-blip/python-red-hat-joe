@@ -1,0 +1,4 @@
+word = input("Enter a word or string: ")
+count = int(input("Enter how many times to repeat: "))
+
+print(word * count)

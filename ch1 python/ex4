@@ -1,0 +1,7 @@
+sentence = input("Enter a sentence: ")
+
+first_char = sentence[0]
+last_char = sentence[-1]
+
+print("First character:", first_char, "| Count:", sentence.count(first_char))
+print("Last character:", last_char, "| Count:", sentence.count(last_char))
